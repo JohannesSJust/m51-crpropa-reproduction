@@ -1,0 +1,77 @@
+{
+  "run": "branch_modelA_Dlow_fadv1e+00",
+  "model": "A",
+  "d0_cm2_s": 2e+28,
+  "f_adv": 1.0,
+  "physics": "branch",
+  "u_rad_passed": 1.6021764869999997e-13,
+  "n_particles": 100000,
+  "tmax_myr": 500.0,
+  "seed": 1000,
+  "n_snapshots": 1000,
+  "dt_snapshot_myr": 0.5,
+  "span_myr": 500.0,
+  "deviates_from_paper_numerics": false,
+  "gzip": true,
+  "snapshots_written": true,
+  "sim_index": -1.0,
+  "inj_index": -2.0,
+  "e_inj_gev": [
+    0.1,
+    50.0
+  ],
+  "z_source_h_kpc": 0.1,
+  "z_source_max_kpc": 0.5,
+  "omp_threads": 8,
+  "omp_num_threads_env": null,
+  "host": "337c0cd0caea",
+  "crpropa": "/opt/crpropa-install/lib/python3.10/site-packages/crpropa/__init__.py",
+  "timing": {
+    "setup_s": 0.022400959000000054,
+    "build_candidates_s": 0.3189389170000001,
+    "run_wall_s": 24.367658969999997,
+    "run_cpu_s": 142.274462,
+    "close_s": 0.0022868749999993554,
+    "omp_threads": 8,
+    "cpu_utilization": 0.7298324296106973,
+    "wall_per_particle_s": 0.00024367658969999997,
+    "cpu_per_particle_s": 0.00142274462,
+    "core_us_per_particle_myr": 104.53850904742212,
+    "extrapolated_core_h_1e5": 0.05415035326666666,
+    "extrapolated_cpu_h_1e5": 0.03952068388888889,
+    "total_wall_s": 25.206645304000002,
+    "count_rows_s": 1.2586284590000005
+  },
+  "lifetimes": {
+    "n_logged": 100000,
+    "n_injected": 100000,
+    "n_double_logged_removed": 0,
+    "n_escape": 99809,
+    "n_minenergy": 191,
+    "n_maxtime": 0,
+    "particle_myr_total": 1864779.5299201002,
+    "particle_myr_within_span": 1864779.5299201002,
+    "mean_myr": 18.647795299201004,
+    "median_myr": 15.9892,
+    "p90_myr": 27.8262,
+    "alive_at_span_unweighted": 0.0,
+    "alive_at_span_E-2_weighted": 0.0
+  },
+  "output": {
+    "electrons.txt.gz": {
+      "bytes": 80097062,
+      "rows": 3778655,
+      "rows_per_particle_myr": 2.0263280132434223
+    },
+    "end_escape.txt.gz": {
+      "bytes": 2420808
+    },
+    "end_maxtime.txt.gz": {
+      "bytes": 20
+    },
+    "end_minenergy.txt.gz": {
+      "bytes": 4736
+    },
+    "extrapolated_snapshot_bytes_1e5": 80097062.0
+  }
+}

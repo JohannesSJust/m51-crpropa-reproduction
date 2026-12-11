@@ -1,0 +1,8 @@
+# Extracted from Fig. 2 (left) of Doerner et al. 2023: grey points beyond r_gc = 13.5 kpc
+# (outside the plotted y-range in the paper; for plotting only, not used in the analysis)
+# The point at 15.5 kpc lies beyond the plotted x-range (invisible in the paper); its
+# error-bar path does not enclose its marker, so its error is not recoverable (written as 0).
+# r_gc[kpc] alpha err_low err_high
+13.96 3.56 0.079998 0.080002
+14.74 3.6 0.080003 0.079997
+15.51 3.94 0 0
