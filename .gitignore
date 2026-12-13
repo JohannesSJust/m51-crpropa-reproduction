@@ -3,6 +3,7 @@
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+.venv/
 
 # Snapshot output of the simulation runs (0.03-1.1 GB per run, 3.7 GB in total).
 # The figures are reproduced from the cached runs/branch/*/spectra.npz.
