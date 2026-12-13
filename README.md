@@ -40,3 +40,9 @@ simulation/   config.py (all parameters), make_inputs.py, run_m51.py (one run), 
 analysis/     m51tools.py, paper_style.py, m51_analysis_branch.ipynb, figures_branch/
 runs/branch/  one folder per run: inputs/, end_*.txt.gz, run_info.json, spectra.npz
 ```
+
+## License
+
+- **Code** (`simulation/`, `analysis/` except `figures_branch/`, `data/extract_from_paper.py`): GNU General Public License v3.0, see `LICENSE`.
+- **Data and figures** (`data/*.dat`, `runs/`, `analysis/figures_branch/`): CC BY 4.0, see `LICENSE-data`. The values in `data/*.dat` were read from the figures of Dörner et al. 2023; please cite that paper as well.
+- **Container images:** they contain CRPropa (GPL-3.0; [github.com/JulienDoerner/CRPropa3](https://github.com/JulienDoerner/CRPropa3/tree/m51), branch `m51`, commit `66d52317`). Its source and license are included in the image under `/opt/CRPropa3`. The Ubuntu packages in the image are under their own licenses.
